@@ -1,0 +1,21 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+namespace ProyectoFinal
+{
+    public partial class Menu : System.Web.UI.Page
+    {
+        protected void btnUsuarios_Click(object sender, ImageClickEventArgs e)
+        {
+            Response.Redirect("Usuarios.aspx");
+        }
+        protected void btnTecnicos_Click(object sender, ImageClickEventArgs e)
+        {
+            Response.Redirect("Tecnicos.aspx");
+        }
+    }
+}
