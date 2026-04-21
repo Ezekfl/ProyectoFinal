@@ -24,6 +24,17 @@
                                 ImageUrl="https://cdn-icons-png.flaticon.com/512/2942/2942781.png" OnClick="btnTecnicos_Click" />
                             <p>Tecnicos</p>
                         </div>
+                         
+                       <div class="grid-item">
+                           <asp:ImageButton ID="samantha1" runat="server" Height="118px" Width="127px" 
+                               ImageUrl="https://cdn-icons-png.flaticon.com/512/5387/5387223.png" OnClick="samantha1_Click" />
+                           <p>Asignaciones</p>
+                       </div>
+                       <div class="grid-item">
+                            <asp:ImageButton ID="hoppy" runat="server" Height="121px" Width="121px" 
+                                ImageUrl="https://img.freepik.com/vector-gratis/auto-detallando-ilustracion-vector-concepto-abstracto-taller-reparacion-automoviles-servicio-cuidado-automoviles-detalles-vehiculos-detalles-servicio-completo-spa-automatico-correccion-pintura-metafora-abstracta-pulido-cera_335657-2950.jpg?semt=ais_hybrid&w=740&q=80" OnClick="hoppy_Click" />
+                            <p>DetallesReparacion</p>
+                        </div>
                     </div>
                 </div>
          <div class="site-footer">Curso de Introducción a la Programación 2026<br />

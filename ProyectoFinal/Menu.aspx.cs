@@ -17,5 +17,13 @@ namespace ProyectoFinal
         {
             Response.Redirect("Tecnicos.aspx");
         }
+        protected void samantha1_Click(object sender, ImageClickEventArgs e)
+        {
+            Response.Redirect("Asignaciones.aspx");
+        }
+        protected void hoppy_Click(object sender, ImageClickEventArgs e)
+        {
+            Response.Redirect("DetallesReparacion.aspx");
+        }
     }
 }
