@@ -13,26 +13,30 @@ namespace ProyectoFinal
         {
             Response.Redirect("Usuarios.aspx");
         }
+
         protected void btnTecnicos_Click(object sender, ImageClickEventArgs e)
         {
             Response.Redirect("Tecnicos.aspx");
         }
+
         protected void btnReparaciones_Click(object sender, ImageClickEventArgs e)
         {
             Response.Redirect("Reparaciones.aspx");
         }
+
         protected void btnEquipos_Click(object sender, ImageClickEventArgs e)
         {
             Response.Redirect("Equipos.aspx");
         }
-        
-    }
+
         protected void samantha1_Click(object sender, ImageClickEventArgs e)
         {
             Response.Redirect("Asignaciones.aspx");
         }
+
         protected void hoppy_Click(object sender, ImageClickEventArgs e)
         {
             Response.Redirect("DetallesReparacion.aspx");
         }
+    }
 }

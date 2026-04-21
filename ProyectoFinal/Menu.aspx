@@ -51,47 +51,45 @@
             background: white;
             border-top: 3px solid #003300;
         }
-    </style>
-</head>
-    <style>
-    body {
-        font-family: Arial;
-        background-color: #f5f5f5;
-    }
+        body {
+            font-family: Arial;
+            background-color: #f5f5f5;
+        }
 
-    .title {
-        text-align: center;
-        font-size: 28px;
-        color: #003300;
-        margin-top: 20px;
-    }
+        .title {
+            text-align: center;
+            font-size: 28px;
+            color: #003300;
+            margin-top: 20px;
+        }
 
-    .grid {
-        display: flex;
-        justify-content: center;
-        gap: 40px;
-        margin-top: 50px;
-    }
+        .grid {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 50px;
+        }
 
-    .grid-item {
-        background: white;
-        padding: 20px;
-        border-radius: 15px;
-        width: 150px;
-        text-align: center;
-        box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
-        transition: 0.3s;
-    }
+        .grid-item {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            width: 150px;
+            text-align: center;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
 
-    .grid-item:hover {
-        transform: scale(1.08);
-    }
+        .grid-item:hover {
+            transform: scale(1.08);
+        }
 
-    .grid-item p {
-        margin-top: 10px;
-        font-weight: bold;
-    }
+        .grid-item p {
+            margin-top: 10px;
+            font-weight: bold;
+        }
 </style>
+</head>
 <body>
     <form id="form1" runat="server">
         <div class="menu-container">

@@ -7,7 +7,7 @@ namespace ProyectoFinal
 {
     public partial class Reparaciones : System.Web.UI.Page
     {
-        string conexion = ConfigurationManager.ConnectionStrings["conexion"].ConnectionString;
+        string conexion = ConfigurationManager.ConnectionStrings["CONEXIONREPARACIONES"].ConnectionString;
 
         protected void Page_Load(object sender, EventArgs e)
         {

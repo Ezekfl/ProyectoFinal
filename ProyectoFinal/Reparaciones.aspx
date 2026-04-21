@@ -3,8 +3,8 @@
 <!DOCTYPE html>
 
 <html xmlns="http://www.w3.org/1999/xhtml">
-    <link rel="stylesheet" type="text/css" href="css/style.css" />
 <head runat="server">
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
     <title>Reparaciones</title>
     <style type="text/css">
         .auto-style1 {
@@ -29,7 +29,7 @@
 
         <br />
 
-        <<asp:GridView ID="GridView1" runat="server"
+        <asp:GridView ID="GridView1" runat="server"
     CssClass="tabla"
     HeaderStyle-BackColor="#003300"
     HeaderStyle-ForeColor="White"

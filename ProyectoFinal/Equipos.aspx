@@ -3,8 +3,8 @@
 <!DOCTYPE html>
 
 <html xmlns="http://www.w3.org/1999/xhtml">
-    <link rel="stylesheet" type="text/css" href="css/style.css" />
 <head runat="server">
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
     <title>Equipos</title>
     <style type="text/css">
         .auto-style1 {
