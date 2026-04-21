@@ -67,10 +67,13 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Equipos.aspx" />
     <Content Include="Asignaciones.aspx" />
     <Content Include="DetallesReparacion.aspx" />
     <Content Include="Menu.aspx" />
+    <Content Include="Reparaciones.aspx" />
     <Content Include="SQLProyectoFinal.sql" />
+    <Content Include="style.css\style.css" />
     <Content Include="Tecnicos.aspx" />
     <Content Include="Usuarios.aspx" />
     <Content Include="Web.config" />
