@@ -17,5 +17,13 @@ namespace ProyectoFinal
         {
             Response.Redirect("Tecnicos.aspx");
         }
+        protected void btnReparaciones_Click(object sender, ImageClickEventArgs e)
+        {
+            Response.Redirect("Reparaciones.aspx");
+        }
+        protected void btnEquipos_Click(object sender, ImageClickEventArgs e)
+        {
+            Response.Redirect("Equipos.aspx");
+        }
     }
 }
